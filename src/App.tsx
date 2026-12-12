@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route, Link, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Login from "./pages/Login";
@@ -63,7 +63,7 @@ function Layout({ children }: { children: React.ReactNode }) {
 
 export default function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
       <AuthProvider>
         <WeddingProvider>
           <ToastContainer
@@ -120,6 +120,6 @@ export default function App() {
           </Layout>
         </WeddingProvider>
       </AuthProvider>
-    </HashRouter>
+    </BrowserRouter>
   );
 }

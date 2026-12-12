@@ -36,7 +36,7 @@ export default function RecuperarSenha() {
     const { data, error } = await supabase.functions.invoke("recuperacao-senha", {
       body: {
         email: parsed.data.email,
-        redirect_to: window.location.origin + "/#/login",
+        redirect_to: window.location.origin + "/login",
       },
     });
 

@@ -63,7 +63,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   function enterDemoMode() {
     activateDemoSession();
     toast.success("Modo demonstrativo ativado!");
-    window.location.hash = "/";
   }
 
   async function loadTenantAndRoles() {
@@ -171,7 +170,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setRoles([]);
       setAuthError(false);
       toast.success("Você saiu do modo demonstrativo.");
-      window.location.hash = "/login";
+      window.location.assign("/login");
       return;
     }
 
@@ -186,7 +185,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setTenantId(null);
       setRoles([]);
       setAuthError(false);
-      window.location.hash = "/login";
+      window.location.assign("/login");
     }
   }
 
