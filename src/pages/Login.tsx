@@ -208,6 +208,10 @@ export default function Login() {
             <Link to="/cadastro" className="text-primary font-medium hover:underline underline-offset-2">
               Criar conta gratuita
             </Link>
+            {" · "}
+            <Link to="/vendas" className="text-primary font-medium hover:underline underline-offset-2">
+              Conhecer o produto
+            </Link>
           </p>
         </div>
       </motion.div>

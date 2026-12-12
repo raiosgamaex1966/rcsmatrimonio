@@ -5,6 +5,7 @@ import Login from "./pages/Login";
 import Cadastro from "./pages/Cadastro";
 import RecuperarSenha from "./pages/RecuperarSenha";
 import AuthError from "./pages/AuthError";
+import Vendas from "./pages/Vendas";
 import { ToastContainer } from "react-toastify";
 import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { WeddingProvider } from "@/contexts/WeddingContext";
@@ -16,6 +17,7 @@ function Layout({ children }: { children: React.ReactNode }) {
   const location = useLocation();
   const isFullAppPage =
     location.pathname === "/" ||
+    location.pathname === "/vendas" ||
     location.pathname === "/login" ||
     location.pathname === "/cadastro" ||
     location.pathname === "/recuperar-senha" ||
@@ -111,6 +113,7 @@ export default function App() {
                   </GuestOnlyRoute>
                 }
               />
+              <Route path="/vendas" element={<Vendas />} />
               <Route path="/auth-error" element={<AuthError />} />
               <Route path="*" element={<NotFound />} />
             </Routes>

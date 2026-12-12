@@ -44,7 +44,7 @@ export const SettingsView: React.FC = () => {
         <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground">
           <strong>Configurações</strong>
         </h1>
-        <p className="text-sm text-muted-foreground">Customize sua experiência Wedding Pro</p>
+        <p className="text-sm text-muted-foreground">Customize sua experiência RCS Matrimônio</p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
